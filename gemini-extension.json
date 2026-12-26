@@ -1,0 +1,10 @@
+{
+  "name": "loudpixel-geo",
+  "version": "1.0.0",
+  "description": "AI search visibility (GEO/AEO) — see which AI engines cite your brand and fix it, from Gemini CLI.",
+  "mcpServers": {
+    "loudpixel": {
+      "httpUrl": "https://loudpixel.ai/mcp"
+    }
+  }
+}
